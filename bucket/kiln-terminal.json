@@ -1,0 +1,43 @@
+{
+  "version": "0.1.6",
+  "description": "Workspace-first terminal with saved workspaces, tabs that remember their folder and split panes",
+  "homepage": "https://github.com/elvisfernandesofficial/kiln-term",
+  "license": "MIT",
+  "notes": "Kiln is not code-signed yet, so Windows SmartScreen may warn the first time you open it.",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/elvisfernandesofficial/kiln-term/releases/download/v0.1.6/Kiln.Terminal_0.1.6_x64-setup.exe",
+      "hash": "71c82f81f587a0043227979d504921539e8d774dd9d1918738aaa7cbcf5c2900"
+    }
+  },
+  "installer": {
+    "file": "Kiln.Terminal_0.1.6_x64-setup.exe",
+    "args": [
+      "/S",
+      "/D=$dir"
+    ]
+  },
+  "uninstaller": {
+    "file": "uninstall.exe",
+    "args": [
+      "/S"
+    ]
+  },
+  "shortcuts": [
+    [
+      "kiln.exe",
+      "Kiln Terminal"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/elvisfernandesofficial/kiln-term/releases/download/v$version/Kiln.Terminal_${version}_x64-setup.exe"
+      }
+    },
+    "hash": {
+      "url": "https://github.com/elvisfernandesofficial/kiln-term/releases/download/v$version/SHA256SUMS"
+    }
+  }
+}
