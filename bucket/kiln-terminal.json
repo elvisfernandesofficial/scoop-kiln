@@ -1,17 +1,17 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.9",
   "description": "Workspace-first terminal with saved workspaces, tabs that remember their folder and split panes",
   "homepage": "https://github.com/elvisfernandesofficial/kiln-term",
   "license": "MIT",
   "notes": "Kiln is not code-signed yet, so Windows SmartScreen may warn the first time you open it.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/elvisfernandesofficial/kiln-term/releases/download/v0.1.7/Kiln.Terminal_0.1.7_x64-setup.exe",
-      "hash": "87dcc72d5c1daf43c36c0d17c6d1d9b6916c190a8cac9b403ecb94cde0a4fe53"
+      "url": "https://github.com/elvisfernandesofficial/kiln-term/releases/download/v0.1.9/Kiln.Terminal_0.1.9_x64-setup.exe",
+      "hash": "1af0da692f5c7b4d2991737360ce28b9fe8f5e18a3d9747b5a487c16456e3619"
     }
   },
   "installer": {
-    "file": "Kiln.Terminal_0.1.7_x64-setup.exe",
+    "file": "Kiln.Terminal_0.1.9_x64-setup.exe",
     "args": [
       "/S",
       "/D=$dir"
